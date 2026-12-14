@@ -20,8 +20,10 @@
             <nav class="nav" id="nav">
                 <a href="#about">Подход</a>
                 <a href="#services">Направления</a>
+                <a href="#body-map">Диагностика</a>
                 <a href="#price">Прайс-лист</a>
                 <a href="#reviews">Отзывы</a>
+                <a href="#blog">Блог</a>
                 <a href="#booking" class="nav-cta">Записаться</a>
             </nav>
 
@@ -45,26 +47,23 @@
                 <p class="hero-lead">Восстановление здоровья, осанки и баланса организма через мягкую остеопатию, кинезиологию и глубокую психокоррекцию. Выздоровление запускается уже на 1 сеансе.</p>
                 <div class="hero-btns">
                     <a href="#booking" class="btn btn-primary btn-shine">Записаться на сеанс</a>
-                    <a href="#price" class="btn btn-ghost">Собрать комплекс услуг</a>
+                    <a href="#body-map" class="btn btn-ghost">Пройти мини-тест</a>
                 </div>
             </div>
 
             <div class="hero-right reveal">
-                <div class="hero-card" id="tilt-card">
-                    <div class="hero-stat">
-                        <span class="stat-big">1 сеанс</span>
-                        <p>для снятия острой боли и запуска самовосстановления организма</p>
-                    </div>
-                    <hr class="card-line">
-                    <div class="hero-stat">
-                        <span class="stat-big">5–10 походов</span>
-                        <p>к психологу заменяет один глубокий сеанс психокоррекции</p>
-                    </div>
-                    <hr class="card-line">
-                    <div class="hero-chips">
-                        <span>Остеолифтинг</span>
-                        <span>Кинезиология</span>
-                        <span>Биохимия</span>
+                <div class="photo-card" id="tilt-card">
+                    <img src="mama.jpg" alt="Оксана Михайленко — Остеопат и Кинезиолог" class="mama-photo">
+                    <div class="photo-overlay">
+                        <div class="overlay-stat">
+                            <strong>1 сеанс</strong>
+                            <span>запускает восстановление организма</span>
+                        </div>
+                        <div class="overlay-line"></div>
+                        <div class="overlay-stat">
+                            <strong>5–10 походов</strong>
+                            <span>к психологу заменяет сеанс психокоррекции</span>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -141,7 +140,75 @@
             </div>
         </div>
     </section>
-    <section id="price" class="section">
+    <section id="body-map" class="section">
+        <div class="container">
+            <div class="sec-head reveal">
+                <span class="eyebrow">Интерактивная диагностика</span>
+                <h2>Нажмите на зону, которая беспокоит</h2>
+                <p>Узнайте, где на самом деле прячется причина дискомфорта</p>
+            </div>
+
+            <div class="diag-grid reveal">
+                <div class="body-stage">
+                    <div class="body-figure">
+                        <div class="body-head"></div>
+                        <div class="body-torso"></div>
+                        <div class="body-legs"></div>
+
+                        <button type="button" class="hotspot active" style="top: 12%; left: 50%;" data-zone="head">
+                            <span class="spot-ping"></span>
+                            <span class="spot-dot">1</span>
+                        </button>
+                        <button type="button" class="hotspot" style="top: 21%; left: 56%;" data-zone="jaw">
+                            <span class="spot-ping"></span>
+                            <span class="spot-dot">2</span>
+                        </button>
+                        <button type="button" class="hotspot" style="top: 38%; left: 46%;" data-zone="back">
+                            <span class="spot-ping"></span>
+                            <span class="spot-dot">3</span>
+                        </button>
+                        <button type="button" class="hotspot" style="top: 52%; left: 54%;" data-zone="belly">
+                            <span class="spot-ping"></span>
+                            <span class="spot-dot">4</span>
+                        </button>
+                        <button type="button" class="hotspot" style="top: 64%; left: 48%;" data-zone="pelvis">
+                            <span class="spot-ping"></span>
+                            <span class="spot-dot">5</span>
+                        </button>
+                    </div>
+                    <span class="stage-hint">👆 Нажмите на любую пульсирующую точку</span>
+                </div>
+
+                <div class="zone-info-card" id="zone-card">
+                    <span class="zone-badge" id="zone-badge">Зона 01 • Голова и шея</span>
+                    <h3 id="zone-title">Головные боли, мигрени и напряжение в шее</h3>
+                    <p id="zone-desc">Часто причина не в самой голове, а в зажатом затылочном нерве, смещении шейных позвонков или спазме диафрагмы.</p>
+                    <div class="zone-solution">
+                        <strong>Как решаем:</strong>
+                        <span id="zone-fix">Мягкая остеопатическая разгрузка основания черепа и освобождение нервных окончаний за 1–2 сеанса.</span>
+                    </div>
+                    <a href="#booking" class="btn btn-primary btn-sm">Записаться на разбор зоны</a>
+                </div>
+            </div>
+
+            <div class="quiz-box reveal">
+                <h3>Быстрый тест: что вам подойдёт лучше всего?</h3>
+                <p>Отметьте 1 или несколько симптомов, которые замечаете у себя:</p>
+                <div class="quiz-tags" id="quiz-tags">
+                    <button type="button" class="q-tag" data-rec="Сеанс кинезиолога (5 000 ₽)">Тянет поясницу или шею</button>
+                    <button type="button" class="q-tag" data-rec="Остеолифтинг (6 000 ₽)">Утренние отёки и тяжесть на лице</button>
+                    <button type="button" class="q-tag" data-rec="Сеанс кинезиолога + работа с ВНЧС">Щёлкает челюсть или сжимаю зубы</button>
+                    <button type="button" class="q-tag" data-rec="Биохимическая коррекция + разбор анализов">Постоянная усталость и туман в голове</button>
+                    <button type="button" class="q-tag" data-rec="Сеанс психокоррекции">Тревожность, стресс и плохой сон</button>
+                </div>
+                <div class="quiz-result" id="quiz-result">
+                    Выберите любой симптом выше — система подскажет оптимальный старт.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="price" class="section section-alt">
         <div class="container">
             <div class="sec-head reveal">
                 <span class="eyebrow">Интерактивный прайс</span>
@@ -260,30 +327,128 @@
         </div>
     </section>
 
-    <section id="reviews" class="section section-alt">
+    <section id="reviews" class="section">
         <div class="container">
             <div class="sec-head reveal">
-                <span class="eyebrow">Отзывы</span>
-                <h2>Что говорят пациенты</h2>
-                <p>Результаты после приёмов в Таганроге</p>
+                <span class="eyebrow">Реальные истории</span>
+                <h2>Что пишут пациенты после приёма</h2>
+                <p>Живые сообщения из переписок с клиентами (листайте стрелками или свайпом)</p>
             </div>
 
-            <div class="grid-3">
-                <div class="review-box reveal">
-                    <div class="stars">★★★★★</div>
-                    <p>«Пришла с острой болью в пояснице, не могла нормально разогнуться. После первого же сеанса вышла с прямой спиной и лёгкостью во всём теле!»</p>
-                    <span class="author">Елена, Таганрог</span>
+            <div class="reviews-slider-wrap reveal">
+                <div class="reviews-track" id="reviews-track">
+                    <div class="chat-card">
+                        <div class="chat-top">
+                            <span class="chat-badge">Боль в руке и плече</span>
+                            <span class="chat-time">21:12</span>
+                        </div>
+                        <p class="chat-msg">«Год мучилась с правым плечом, ни уколы, ни массаж, ни мази не помогали — не могла поднять руку. А вы просто сжали мне таз — и боль ушла на 70% после первого приёма, а потом вовсе прошла! Вернулась к тренеру, вернулась амплитуда, которая давно забылась.»</p>
+                        <div class="chat-reply">
+                            <strong>Ответ Оксаны:</strong> «Оказалось дело не в плече, а в тазу. Нашли причину — тело справилось само.»
+                        </div>
+                    </div>
+
+                    <div class="chat-card">
+                        <div class="chat-top">
+                            <span class="chat-badge">Головные боли и ЖКТ</span>
+                            <span class="chat-time">17:45</span>
+                        </div>
+                        <p class="chat-msg">«Оксана Александровна, спасибо, что вернули жизнь! Жила на обезболивающих каждый день, измучили головные боли и постоянное вздутие. Только вы нашли причину в затылке и нерве. Через 2 недели стала спать спокойно, голова вообще не болит!»</p>
+                        <div class="chat-reply">
+                            <strong>Ответ Оксаны:</strong> «Всегда рада помочь, когда находится истинный источник проблемы.»
+                        </div>
+                    </div>
+
+                    <div class="chat-card">
+                        <div class="chat-top">
+                            <span class="chat-badge">Боль в крестце</span>
+                            <span class="chat-time">09:28</span>
+                        </div>
+                        <p class="chat-msg">«Оксана, не могу молчать... у меня перестал болеть крестец! 3 месяца мучал, ничего не помогало. Спасибо огромное за ваши руки!»</p>
+                        <div class="chat-reply">
+                            <strong>Ответ Оксаны:</strong> «Ваше тело очень благодарное: убрали причину — далее само справилось.»
+                        </div>
+                    </div>
+
+                    <div class="chat-card">
+                        <div class="chat-top">
+                            <span class="chat-badge">Психокоррекция</span>
+                            <span class="chat-time">21:06</span>
+                        </div>
+                        <p class="chat-msg">«У меня просто эмоции зашкаливают! Так благодарна, что ты вытянула это наружу. Тело спокойно как удав, перестали крутить стопы, сплю как никогда. Твоя светлая голова и руки творят чудеса!»</p>
+                        <div class="chat-reply">
+                            <strong>Ответ Оксаны:</strong> «Глубокая работа с бессознательным и позитивными установками творят чудеса.»
+                        </div>
+                    </div>
+
+                    <div class="chat-card">
+                        <div class="chat-top">
+                            <span class="chat-badge">Осанка, шея и живот</span>
+                            <span class="chat-time">17:29</span>
+                        </div>
+                        <p class="chat-msg">«Хочу поделиться: живот начал втягиваться, левая сторона расслабилась, шея и голова тоже! Интересно ощущать, что мышцы, которые вновь включились, хотят двигаться и играть. Удивительно точное попадание!»</p>
+                        <div class="chat-reply">
+                            <strong>Ответ Оксаны:</strong> «Когда уходят зажимы, тело само выстраивает правильный баланс.»
+                        </div>
+                    </div>
                 </div>
-                <div class="review-box reveal">
-                    <div class="stars">★★★★★</div>
-                    <p>«Делала остеолифтинг — результат превзошёл все ожидания. Ушли отёки, расслабилась челюсть, лицо буквально раскрылось без единого укола.»</p>
-                    <span class="author">Марина, Таганрог</span>
+
+                <div class="slider-controls">
+                    <button type="button" class="slider-btn" id="rev-prev" aria-label="Назад">←</button>
+                    <button type="button" class="slider-btn" id="rev-next" aria-label="Вперёд">→</button>
                 </div>
-                <div class="review-box reveal">
-                    <div class="stars">★★★★★</div>
-                    <p>«Очень впечатлил разбор анализов и психокоррекция. Нашли истинную причину хронической усталости, о которой в поликлинике даже не упоминали.»</p>
-                    <span class="author">Анна, Таганрог</span>
-                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="blog" class="section section-alt">
+        <div class="container">
+            <div class="sec-head reveal">
+                <span class="eyebrow">Полезное о здоровье</span>
+                <h2>Блог и заметки специалиста</h2>
+                <p>Разборы биохимии, микроэлементов и причин сбоев в организме простым языком</p>
+            </div>
+
+            <div class="blog-tabs reveal" id="blog-tabs">
+                <button type="button" class="tab-btn active" data-filter="all">Все статьи</button>
+                <button type="button" class="tab-btn" data-filter="micro">Микроэлементы</button>
+            </div>
+
+            <div class="grid-3 blog-grid" id="blog-grid">
+                <article class="blog-card reveal" data-cat="micro">
+                    <span class="blog-tag">Микроэлементы</span>
+                    <h3>Ашваганда: природный антистресс и дофамин</h3>
+                    <p>Регулирует уровень кортизола, помогает наладить глубокий сон и поддерживает работу щитовидной железы. Кроме того, мягко повышает дофамин — появляются силы не просто «хотеть», а действовать.</p>
+                    <div class="blog-note">Важно: подбор дозировки и курса проводится индивидуально на приёме.</div>
+                </article>
+
+                <article class="blog-card reveal" data-cat="micro">
+                    <span class="blog-tag">Микроэлементы</span>
+                    <h3>Куркумин: почему «просто специя в кашу» не работает</h3>
+                    <p>Природный противовоспалительный помощник: снижает отёчность, защищает сосуды и мозг. Но без правильных жиров и пиперина он почти не усваивается организмом.</p>
+                    <div class="blog-note">На биохимическом сеансе тестируем, в какой форме нутриент усвоится именно у вас.</div>
+                </article>
+
+                <article class="blog-card reveal" data-cat="micro">
+                    <span class="blog-tag">Микроэлементы</span>
+                    <h3>Цитросепт: натуральная защита без вреда для флоры</h3>
+                    <p>Экстракт косточек грейпфрута работает против грибков, паразитов и бактерий, улучшает пищеварение и помогает при кандидозе, сохраняя собственную полезную микрофлору.</p>
+                    <div class="blog-note">Применяется курсами под контролем специалиста.</div>
+                </article>
+
+                <article class="blog-card reveal" data-cat="micro">
+                    <span class="blog-tag">Микроэлементы</span>
+                    <h3>Что объединяет тревожность, мозговой туман и насморк?</h3>
+                    <p>Часто за хронической усталостью, плохим пищеварением и тревожностью стоят скрытые нагрузки на организм. Мягкая коррекция травами и нутриентами переводит тело из режима «выживания» в режим восстановления.</p>
+                    <div class="blog-note">Диагностика проводится через мышечное тестирование.</div>
+                </article>
+
+                <article class="blog-card reveal" data-cat="micro">
+                    <span class="blog-tag">Биохимия</span>
+                    <h3>Перекисное окисление липидов (ПОЛ): как защитить клетки</h3>
+                    <p>Стресс, фастфуд и «витамины наугад» запускают окислительный стресс — жиры клеточных мембран буквально «прогорают». Чтобы защитить клетки, организму нужны антиоксиданты: глутатион, коэнзим Q10 и витамин Е.</p>
+                    <div class="blog-note">На приёме проверяем уровень ПОЛ и подбираем точечную защиту.</div>
+                </article>
             </div>
         </div>
     </section>
